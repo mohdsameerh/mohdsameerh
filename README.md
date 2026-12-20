@@ -1,16 +1,29 @@
-## Hi there 👋
+# Mohd Sameer
 
-<!--
-**mohdsameerh/mohdsameerh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity · Artificial Intelligence · Privacy Engineering · Automation**
 
-Here are some ideas to get you started:
+Based in Dublin, Ireland. Interested in how software, intelligent systems and security controls can make digital services more trustworthy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of exploration
+
+- **Cybersecurity:** web security, vulnerability intelligence and security controls.
+- **Artificial intelligence:** explainable systems, document analysis and risk assessment.
+- **Privacy engineering:** tracking detection, data minimisation and privacy by design.
+- **Automation:** APIs, repeatable workflows and practical analytical tools.
+
+## Project roadmap
+
+| Project | Focus |
+| --- | --- |
+| Security Header Scanner | HTTP security configuration analysis |
+| Privacy Inspector | Website tracking and cookie inspection |
+| Cyber Risk Dashboard | Security controls and remediation priorities |
+| AI Governance Engine | Explainable risk classification |
+| Intelligent Document Analyzer | Structured document extraction |
+| Threat Intelligence Monitor | Public vulnerability advisories |
+
+These are planned projects, not completed releases. Source code, documentation and tests will be published as each project develops.
+
+## Development principles
+
+Readable code, reproducible results, transparent limitations and security-conscious design.
