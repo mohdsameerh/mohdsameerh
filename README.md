@@ -28,16 +28,16 @@ What can a product team learn from a system card, and what should it test before
 <tr>
 <td valign="top">
 
-**[Technology vendor review](https://mohd-sameer-law.vercel.app/projects/vendor-review.html)**
+**[Irish technology M&A · Buyer memo](https://mohd-sameer-law.vercel.app/work/irish-technology-ma.html)**
 
-Project overview · A worksheet for procurement teams reviewing contract terms, personal data and a supplier’s use of AI.
+Should a buyer pay €12m for a software company if a key customer can leave and ownership of the code is uncertain? A fictional Irish transaction.
 
 </td>
 <td valign="top">
 
-**[A first software contract](https://mohd-sameer-law.vercel.app/projects/innovation.html)**
+**[Elastic · Commercial software licensing](https://mohd-sameer-law.vercel.app/work/elastic-software-licensing.html)**
 
-Project overview · A worksheet for tracing who owns the code and what rights a software business can grant its first customer.
+When does adding search to a product become a managed service? I examine Elastic’s published licences and the terms a software supplier would need to check before launch.
 
 </td>
 </tr>
